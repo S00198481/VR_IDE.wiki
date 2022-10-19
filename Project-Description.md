@@ -1,0 +1,16 @@
+## Context/Overview
+A common problem encountered by many individuals who may find themselves working remotely is focus. Many people may struggle to fully focus when forced into a remote work setting, due to distractions taking place in their environment, or lack of a private, peaceful area to work. Some people may struggle with productivity, being limited to one small screen or perhaps not having a desk at all to work from at all. This culminates in reduced productivity, project delays and unhappy, frustrated workers. I experienced this first hand when working remotely while ill with Covid. This experience spawned the solution I now propose.
+
+## Proposed Solution
+I propose a virtual workspace as a solution to this problem. This virtual workspace will run as a VR app on an Oculus Quest 2 VR headset. This app will allow a user to fully immerse themselves in a peaceful, relaxing and quiet setting for work. The application will have a number of features which differentiate it from any other similar application on the market.
+•	The application will allow the user to open multiple virtual monitors for each application. This gives the user the flexibility to use as many screens as they need, and to seamlessly multitask between them. For example, a student may have a massive screen in front of them displaying VS Code, with a smaller screen to their right displaying MS Teams and a screen above their head displaying Spotify. These can be manipulated and moved in a 3d space.
+
+•	Each user will be assigned an AWS virtual PC to connect to as a workspace. This eliminates the need for a personal PC. Each required application will run on the virtual PC, also freeing up the headset’s processing hardware, allowing for longer battery life.
+
+•	The application will have a partner web app, where the user logs in and customises their workspace settings. Perhaps they change the 3d environment in which they work, or they add a new application to their workspace. This reduces the need to fiddle with settings once the headset is set up.
+
+•	The Oculus Quest 2 is fitted with basic IR cameras for tracking of the 3d space around it. I believe that these cameras could be used to implement basic Mixed-Reality elements to the app. For example, a common issue with VR apps is the lack of spatial awareness in the real world. I would like to try to use reflective markers to bring an awareness of the user’s physical space into their VR space. For example, a cylindrical outline in the user’s VR workspace will indicate to the user where their coffee mug sits on their desk.
+
+
+## Proposed Technology
+The application will be a Unity project, written using C#, running on an Oculus Quest 2 headset. The application will connect to an AWS EC2 instance, and use an RDP connection to display the different apps running on the virtual machine. User settings regarding their EC2 instance as well as their environment settings will be stored on a MySQL (not fully sure on which RDBMS to use) database, with settings being customised from a basic Angular companion web-app. The IR cameras built into the headset will be used to implement basic mixed-reality functionality. I would also like to implement Meta’s hand-tracking SDK to remove the need for controllers, however this may not be feasible in the time available.
