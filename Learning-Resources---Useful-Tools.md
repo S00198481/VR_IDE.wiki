@@ -5,7 +5,8 @@ https://github.com/hecomi/UnityRemoteDesktopDuplication
 Japanese article detailing and documenting usage of desktop screen as texture in Unity engine (2016 - a little too old for me to trust but interesting).
 https://tips.hecomi.com/entry/2016/12/04/125641 
 
-2022/11/06
+**2022/11/06**
+
 Researched options for implementing RDP or VNC connections within a Unity engine application. This resulted in no working examples, however I came across some interesting discussions for taking working examples of remote desktop apps written in C# for the WPF framework, and refactoring them to render the connection's display to a 2D texture in Unity. The following resources were very interesting.
 https://cdot.senecacollege.ca/projects/vncsharp/
 https://github.com/cfloutier/Unity-VNC-Client
