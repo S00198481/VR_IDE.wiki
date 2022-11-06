@@ -17,5 +17,7 @@ Researched options for implementing RDP or VNC connections within a Unity engine
 
 
 From this research, I have found the following class can be used in Windows applications to initiate an RDP connection.
+
 https://learn.microsoft.com/en-us/windows/win32/termserv/msrdpclient7notsafeforscripting
+
 I am now in the process of using this class to initiate a test connection from an Oculus Quest application
