@@ -12,5 +12,7 @@ After many weeks playing with Unity and building test apps to get used to buildi
 
 * I have also attempted to implement the VNC# .dll to access screensharing via the VNC protocol. However, this application depends heavily on WPF Panel objects. Seeing as this is an open-source project however, I have cloned the source code repository for VNC#, and have now begun to work through it to see if I can replicate its' behaviour and render the remote framebuffer to a Unity RenderTexture.
 
-*I have also reached the free limit for Git LFS by trying to get this project pushed to an online repo. I have been left with no option but to subscribe to a data pack to increase the LFS limit for my account. 
+* I have also reached the free limit for Git LFS by trying to get this project pushed to an online repo. I have been left with no option but to subscribe to a data pack to increase the LFS limit for my account. 
+
+* Success! I was finally able to get the repo pushed online, however at the cost of my previous commit history. My first commits were made with the .gitignore setup incorrectly, meaning that when I pushed, it was attempting to push the full /Library/ directory which was far too large to commit. After moving to a new branch, deleting the old one and renaming the new branch as 'master', I was able to finally push successfully.
 
