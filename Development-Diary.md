@@ -1,5 +1,7 @@
 # Development Week 06/11/2022
 
+After many weeks playing with Unity and building test apps to get used to building VR UI elements, it is time to get into the meat of this project, the networking. As such I will now record each week's progress here.
+
 This week has been spent testing different implementations of the RDP protocol in the Unity application. I attempted to use Microsoft's own RDP dll package, however this proved fruitless as it was not compatible with the Android architecture.
 
 I have also struggled to get my repository pushed remotely, as Git LFS (Large File System) does not seem to be working correctly. I will continue committing locally until I can get the problem fixed.
