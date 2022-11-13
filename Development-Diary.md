@@ -2,14 +2,15 @@
 
 After many weeks playing with Unity and building test apps to get used to building VR UI elements, it is time to get into the meat of this project, the networking. As such I will now record each week's progress here.
 
-This week has been spent testing different implementations of the RDP protocol in the Unity application. I attempted to use Microsoft's own RDP dll package, however this proved fruitless as it was not compatible with the Android architecture.
+*This week has been spent testing different implementations of the RDP protocol in the Unity application. I attempted to use Microsoft's own RDP dll package, however this proved fruitless as it was not compatible with the Android architecture.
 
-I have also struggled to get my repository pushed remotely, as Git LFS (Large File System) does not seem to be working correctly. I will continue committing locally until I can get the problem fixed.
+*I have also struggled to get my repository pushed remotely, as Git LFS (Large File System) does not seem to be working correctly. I will continue committing locally until I can get the problem fixed.
 
-Also, I have begun work on the literature review for the project. I will be looking at the technical history of VR, as well as a look at the psychology and usability of working in VR.
+*Also, I have begun work on the literature review for the project. I will be looking at the technical history of VR, as well as a look at the psychology and usability of working in VR.
 
-After some effort trying tom implement FreeRDP into the project, this has now proven to be a dead end as it cannot be built an Android application, it relies on .dll files compatible only with Windows machines
+*After some effort trying tom implement FreeRDP into the project, this has now proven to be a dead end as it cannot be built an Android application, it relies on .dll files compatible only with Windows machines
 
-I have also attempted to implement the VNC# .dll to access screensharing via the VNC protocol. However, this application depends heavily on WPF Panel objects. Seeing as this is an open-source project however, I have cloned the source code repository for VNC#, and have now begun to work through it to see if I can replicate its' behaviour and render the remote framebuffer to a Unity RenderTexture.
+*I have also attempted to implement the VNC# .dll to access screensharing via the VNC protocol. However, this application depends heavily on WPF Panel objects. Seeing as this is an open-source project however, I have cloned the source code repository for VNC#, and have now begun to work through it to see if I can replicate its' behaviour and render the remote framebuffer to a Unity RenderTexture.
 
-I have also reached the free limit for Git LFS by trying to get this project pushed to an online repo. I have been left with no option but to subscribe to a data pack to increase the LFS limit for my account. 
+*I have also reached the free limit for Git LFS by trying to get this project pushed to an online repo. I have been left with no option but to subscribe to a data pack to increase the LFS limit for my account. 
+
