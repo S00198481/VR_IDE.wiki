@@ -20,3 +20,5 @@ After many weeks playing with Unity and building test apps to get used to buildi
 # Development Week 13/11/2022
 
 * I have begun moving source files from the VNC# repository into the Unity environment. Once these have all been added and the project successfully compiles, I will begin to prune these classes and attempt to present the VNC connection on a piece of VR UI.
+
+* Issue discovered during implementation of VNC# classes - They rely on .Net's System.Drawing package, which will I do not believe will work correctly on Android. I will continue implementing VNC#'s networking classes and then look further into a solution.
