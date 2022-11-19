@@ -16,3 +16,7 @@ After many weeks playing with Unity and building test apps to get used to buildi
 
 * Success! I was finally able to get the repo pushed online, however at the cost of my previous commit history. My first commits were made with the .gitignore setup incorrectly, meaning that when I pushed, it was attempting to push the full /Library/ directory which was far too large to commit. After moving to a new branch, deleting the old one and renaming the new branch as 'master', I was able to finally push successfully.
 
+
+# Development Week 13/11/2022
+
+* I have begun moving source files from the VNC# repository into the Unity environment. Once these have all been added and the project successfully compiles, I will begin to prune these classes and attempt to present the VNC connection on a piece of VR UI.
