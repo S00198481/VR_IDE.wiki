@@ -22,3 +22,7 @@ After many weeks playing with Unity and building test apps to get used to buildi
 * I have begun moving source files from the VNC# repository into the Unity environment. Once these have all been added and the project successfully compiles, I will begin to prune these classes and attempt to present the VNC connection on a piece of VR UI.
 
 * Issue discovered during implementation of VNC# classes - They rely on .Net's System.Drawing package, which will I do not believe will work correctly on Android. I will continue implementing VNC#'s networking classes and then look further into a solution.
+
+* I tried utilising SixLabors ImageSharp package to replace the functionality of .Net's System.Drawing, and it did work for some basic utilities such as Rectangles and Points, however Bitmaps behave differently in ImageSharp. I am considering moving to a new approach, as with 2 months to go until interim presentations I have no fully working prototype.
+
+* I am scoping out a new approach - This approach involves a Quest application, a web service and the virtual PC. The Quest app will load up, and a user will be selected. Once selected, the app will load up a web browser on a UI panel which will auto connect to a web application which handles the remote connection to the virtual PC. Will begin testing now.
