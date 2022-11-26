@@ -12,7 +12,7 @@ Researched options for implementing RDP or VNC connections within a Unity engine
 * https://cdot.senecacollege.ca/projects/vncsharp/
 * https://github.com/cfloutier/Unity-VNC-Client
 * https://forum.unity.com/threads/vnc-client-code-for-unity.315585/
-* https://www.youtube.com/watch?v=HJN8uvtn850&ab_channel=NomanAliTechnical
+* https://www.youtube.com/watch?v=HJN8uvtn850&ab_channel=NomanAliTechnical 
 
 From this research, I have found the following class can be used in Windows applications to initiate an RDP connection.
 
@@ -25,3 +25,6 @@ I am now in the process of using this class to initiate a test connection from a
 After experimenting with the above class, it will not be compatible with the Android architecture of Oculus Quest. Will now attempt to implement the following tool: 
 
 * https://www.freerdp.com/
+
+**2022/11/26**
+* https://github.com/IanPhilips/UnityOculusAndroidVRBrowser
