@@ -31,3 +31,5 @@ After many weeks playing with Unity and building test apps to get used to buildi
 # Development Week 20/11/2022
 
 * I am beginning to implement a web browser in place of a VNC/RDP connection. I hope to have this web browser built into the Unity project in time for the interim presentations.
+
+* UI refactored to bring in line with basic browser functionality. Browser buttons working, however browser display not appearing. Search bar also not editable.
