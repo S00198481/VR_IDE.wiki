@@ -33,3 +33,20 @@ After many weeks playing with Unity and building test apps to get used to buildi
 * I am beginning to implement a web browser in place of a VNC/RDP connection. I hope to have this web browser built into the Unity project in time for the interim presentations.
 
 * UI refactored to bring in line with basic browser functionality. Browser buttons working, however browser display not appearing. Search bar also not editable.
+
+
+# December / January - Focused on research & exams
+
+
+# Development Week 13/02/2022
+
+* After interim presentations and research, a decision was made to change the direction of the project into that of a research project. This application will now be used to compare the typing skills of users in virtual reality vs those who are not. The Interaction SDK will be used in order to see if the presence of a keyboard in VR improves typing skills.
+
+* Hand tracking implemented, keyboard tracking in progress. Issues encountered relating to Oculus SDK tracked keyboard positioning and appearance in VR environment.
+
+
+# Development Week 20/02/2022
+
+* Keyboard tracking fully implemented and working correctly. 
+
+* Hand interaction with UI elements in progress. Existing UI requires refactoring. Currently in progress. User will be able to interact with UI through pinch gestures pointed towards desired UI elements.
