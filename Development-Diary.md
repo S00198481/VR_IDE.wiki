@@ -50,3 +50,13 @@ After many weeks playing with Unity and building test apps to get used to buildi
 * Keyboard tracking fully implemented and working correctly. 
 
 * Hand interaction with UI elements in progress. Existing UI requires refactoring. Currently in progress. User will be able to interact with UI through pinch gestures pointed towards desired UI elements.
+
+# Development Week 06/03/2022
+
+* Existing UI requires refactored. Hand gesture interaction with UI panel working.
+
+* Changes to UI panel causing issues with Bluetooth keyboard keystrokes. Research in progress as to cause, no solution as of yet.
+
+# Development Week 20/03/2022
+
+* Keystroke issues still present. No solution found as of yet. Research document and other projects taking time away from this project.
