@@ -60,3 +60,16 @@ After many weeks playing with Unity and building test apps to get used to buildi
 # Development Week 20/03/2022
 
 * Keystroke issues still present. No solution found as of yet. Research document and other projects taking time away from this project.
+
+# Development Week 27/03/2022
+
+* UI Restyled for purpose of usability testing study.
+
+# Development Week 03/04/2022
+
+* Experimented with scripts to directly read keycode of keyboard input. Promising initial tests, needs a lot of work to emulate full typing capabilities.
+
+# Development Week 10/04/2022
+
+* Further work into directly reading keycodes has proven successful. Majority of keyboard input functionality now present. A few remaining issues to be ironed out, and some clipping issues with hand models. Some scripting remains for interaction with Cloud services for storage of typing performance.
+
